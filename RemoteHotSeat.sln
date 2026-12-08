@@ -1,0 +1,48 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RemoteHotSeat.Host", "src\RemoteHotSeat.Host\RemoteHotSeat.Host.csproj", "{2B5F95A1-7C21-4D31-9F4B-001000000001}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RemoteHotSeat.Client", "src\RemoteHotSeat.Client\RemoteHotSeat.Client.csproj", "{2B5F95A1-7C21-4D31-9F4B-001000000002}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RemoteHotSeat.Core", "src\RemoteHotSeat.Core\RemoteHotSeat.Core.csproj", "{2B5F95A1-7C21-4D31-9F4B-001000000003}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RemoteHotSeat.Input", "src\RemoteHotSeat.Input\RemoteHotSeat.Input.csproj", "{2B5F95A1-7C21-4D31-9F4B-001000000004}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RemoteHotSeat.Protocol", "src\RemoteHotSeat.Protocol\RemoteHotSeat.Protocol.csproj", "{2B5F95A1-7C21-4D31-9F4B-001000000005}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RemoteHotSeat.Core.Tests", "tests\RemoteHotSeat.Core.Tests\RemoteHotSeat.Core.Tests.csproj", "{2B5F95A1-7C21-4D31-9F4B-001000000006}"
+EndProject
+Global
+    GlobalSection(SolutionConfigurationPlatforms) = preSolution
+        Debug|Any CPU = Debug|Any CPU
+        Release|Any CPU = Release|Any CPU
+    EndGlobalSection
+    GlobalSection(ProjectConfigurationPlatforms) = postSolution
+        {2B5F95A1-7C21-4D31-9F4B-001000000001}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {2B5F95A1-7C21-4D31-9F4B-001000000001}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {2B5F95A1-7C21-4D31-9F4B-001000000001}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {2B5F95A1-7C21-4D31-9F4B-001000000001}.Release|Any CPU.Build.0 = Release|Any CPU
+        {2B5F95A1-7C21-4D31-9F4B-001000000002}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {2B5F95A1-7C21-4D31-9F4B-001000000002}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {2B5F95A1-7C21-4D31-9F4B-001000000002}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {2B5F95A1-7C21-4D31-9F4B-001000000002}.Release|Any CPU.Build.0 = Release|Any CPU
+        {2B5F95A1-7C21-4D31-9F4B-001000000003}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {2B5F95A1-7C21-4D31-9F4B-001000000003}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {2B5F95A1-7C21-4D31-9F4B-001000000003}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {2B5F95A1-7C21-4D31-9F4B-001000000003}.Release|Any CPU.Build.0 = Release|Any CPU
+        {2B5F95A1-7C21-4D31-9F4B-001000000004}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {2B5F95A1-7C21-4D31-9F4B-001000000004}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {2B5F95A1-7C21-4D31-9F4B-001000000004}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {2B5F95A1-7C21-4D31-9F4B-001000000004}.Release|Any CPU.Build.0 = Release|Any CPU
+        {2B5F95A1-7C21-4D31-9F4B-001000000005}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {2B5F95A1-7C21-4D31-9F4B-001000000005}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {2B5F95A1-7C21-4D31-9F4B-001000000005}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {2B5F95A1-7C21-4D31-9F4B-001000000005}.Release|Any CPU.Build.0 = Release|Any CPU
+        {2B5F95A1-7C21-4D31-9F4B-001000000006}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {2B5F95A1-7C21-4D31-9F4B-001000000006}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {2B5F95A1-7C21-4D31-9F4B-001000000006}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {2B5F95A1-7C21-4D31-9F4B-001000000006}.Release|Any CPU.Build.0 = Release|Any CPU
+    EndGlobalSection
+EndGlobal

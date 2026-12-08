@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\RemoteHotSeat.Core\RemoteHotSeat.Core.csproj" />
+    <ProjectReference Include="..\RemoteHotSeat.Input\RemoteHotSeat.Input.csproj" />
+    <ProjectReference Include="..\RemoteHotSeat.Protocol\RemoteHotSeat.Protocol.csproj" />
+  </ItemGroup>
+</Project>
